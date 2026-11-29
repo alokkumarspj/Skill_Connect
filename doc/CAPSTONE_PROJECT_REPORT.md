@@ -17,7 +17,7 @@
 **Project Track:** Full-Stack Enterprise Application Development  
 **Academic / Evaluation Year:** 2026–2027  
 **Host Organization / Context:** Wipro Talent Transformation & Project Assessment  
-**Repository:** [https://github.com/Deo-Mohan/Wipro-Project-.git](https://github.com/Deo-Mohan/Wipro-Project-.git)  
+**Repository:** [https://github.com/alokkumarspj/Skill_Connect.git](https://github.com/alokkumarspj/Skill_Connect.git)  
 
 ---
 
@@ -931,7 +931,7 @@ flowchart LR
 | **5. API Documentation** | `doc/api_reference.md`, `tests/api-requests.http` | VERIFIED (100%) |
 | **6. Screen Showcase** | `doc/screen_showcase.md` (10 visual layouts) | VERIFIED (100%) |
 | **7. Test Cases / Results** | `doc/test_cases_and_results.md` (7 passing tests) | VERIFIED (100%) |
-| **8. Git Repository Link** | `https://github.com/Deo-Mohan/Wipro-Project-.git` | VERIFIED (100%) |
+| **8. Git Repository Link** | `https://github.com/alokkumarspj/Skill_Connect.git` | VERIFIED (100%) |
 | **9. Demonstration Runner** | `run-all.ps1`, `run-all.bat`, `docker-compose.yml` | VERIFIED (100%) |
 
 ### 7.2 System Performance, Resiliency & Latency Analysis
@@ -977,4 +977,4 @@ The **SkillConnect** platform successfully realizes all functional, non-function
 6. **Spring Cloud OpenFeign Reference**: [https://docs.spring.io/spring-cloud-openfeign/docs/current/reference/html/](https://docs.spring.io/spring-cloud-openfeign/docs/current/reference/html/)
 7. **React Documentation**: [https://react.dev/](https://react.dev/)
 8. **Tailwind CSS Documentation**: [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
-9. **Project GitHub Repository**: [https://github.com/Deo-Mohan/Wipro-Project-.git](https://github.com/Deo-Mohan/Wipro-Project-.git)
+9. **Project GitHub Repository**: [https://github.com/alokkumarspj/Skill_Connect.git](https://github.com/alokkumarspj/Skill_Connect.git)

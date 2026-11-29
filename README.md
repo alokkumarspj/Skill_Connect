@@ -19,7 +19,7 @@
 
 **Lead Developer / Author**: **Alok Kumar**  
 **Academic / Training Context**: Wipro Talent Transformation Capstone Project  
-**Repository**: [https://github.com/Deo-Mohan/Wipro-Project-.git](https://github.com/Deo-Mohan/Wipro-Project-.git)  
+**Repository**: [https://github.com/alokkumarspj/Skill_Connect.git](https://github.com/alokkumarspj/Skill_Connect.git)  
 **Submission Dossier & Report**: [doc/CAPSTONE_PROJECT_REPORT.md](doc/CAPSTONE_PROJECT_REPORT.md) | [SkillConnect_Capstone_Project_Report.docx](doc/SkillConnect_Capstone_Project_Report.docx)
 
 ---

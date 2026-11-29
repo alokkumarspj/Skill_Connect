@@ -176,7 +176,7 @@ def main():
         ("Project Role:", "Full-Stack Software Engineer"),
         ("Program Track:", "Wipro Java Full-Stack Development"),
         ("Submission Date:", "November 2026"),
-        ("Project Repository:", "https://github.com/Deo-Mohan/Wipro-Project-.git"),
+        ("Project Repository:", "https://github.com/alokkumarspj/Skill_Connect.git"),
         ("Evaluation Status:", "Verified & Production Ready (100% Automated Tests Passing)")
     ]
     for row_idx, (col1, col2) in enumerate(meta_data):
@@ -225,7 +225,7 @@ def main():
             r.font.size = Pt(10.5)
 
     add_heading_with_spacing(doc, "CANDIDATE DECLARATION", level=2, space_before=36, space_after=12, color=(15, 23, 42))
-    add_paragraph(doc, "I hereby declare that this technical project report and the underlying codebase pushed to the repository https://github.com/Deo-Mohan/Wipro-Project-.git is entirely my own original work. Every component adheres to industry coding conventions, with clean package layering, meaningful human-authored comments, and zero plagiarism.", space_after=12)
+    add_paragraph(doc, "I hereby declare that this technical project report and the underlying codebase pushed to the repository https://github.com/alokkumarspj/Skill_Connect.git is entirely my own original work. Every component adheres to industry coding conventions, with clean package layering, meaningful human-authored comments, and zero plagiarism.", space_after=12)
 
     doc.add_page_break()
 
@@ -739,7 +739,7 @@ void enrollStudent_WhenAlreadyEnrolled_ThrowsException() {
         ("5. API Documentation", "doc/api_reference.md, tests/api-requests.http", "VERIFIED (100%)"),
         ("6. Screen Showcase", "doc/screen_showcase.md (10 visual layouts)", "VERIFIED (100%)"),
         ("7. Test Cases / Results", "doc/test_cases_and_results.md (7 passing tests)", "VERIFIED (100%)"),
-        ("8. Git Repository Link", "https://github.com/Deo-Mohan/Wipro-Project-.git", "VERIFIED (100%)"),
+        ("8. Git Repository Link", "https://github.com/alokkumarspj/Skill_Connect.git", "VERIFIED (100%)"),
         ("9. Demonstration Runner", "run-all.ps1, run-all.bat, docker-compose.yml", "VERIFIED (100%)")
     ]
     for r_i, row in enumerate(deliv_matrix):
@@ -787,7 +787,7 @@ void enrollStudent_WhenAlreadyEnrolled_ThrowsException() {
     add_paragraph(doc, "6. Spring Cloud OpenFeign Reference: https://docs.spring.io/spring-cloud-openfeign/docs/current/reference/html/", space_after=4)
     add_paragraph(doc, "7. React Documentation: https://react.dev/", space_after=4)
     add_paragraph(doc, "8. Tailwind CSS Documentation: https://tailwindcss.com/docs", space_after=4)
-    add_paragraph(doc, "9. Project GitHub Repository: https://github.com/Deo-Mohan/Wipro-Project-.git", space_after=14)
+    add_paragraph(doc, "9. Project GitHub Repository: https://github.com/alokkumarspj/Skill_Connect.git", space_after=14)
 
     output_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'doc', 'SkillConnect_Capstone_Project_Report.docx')
     doc.save(output_path)

@@ -40,7 +40,7 @@ const DevelopersPage = () => {
       ],
       links: {
         github: 'https://github.com/alokkumarspj',
-        linkedin: 'https://www.linkedin.com/in/alok-kumar-04ba70317?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+        linkedin: 'https://www.linkedin.com/in/alok-thakur2004/',
         email: 'mailto:alokkumargohi@gmail.com',
       },
     },
@@ -49,7 +49,7 @@ const DevelopersPage = () => {
       role: 'Frontend & UI/UX Engineer',
       badge: 'Core Contributor',
       bio: 'Built responsive React 18 interfaces, Tailwind CSS component systems, course discovery flows, and interactive student dashboards.',
-      image: '/illustrations/krishna-avatar.jpg',
+      image: '/illustrations/developer-avatar-2.jpg',
       skills: [
         { label: 'React 18', tone: 'blue' },
         { label: 'Tailwind CSS', tone: 'success' },
@@ -57,7 +57,7 @@ const DevelopersPage = () => {
         { label: 'Axios & Routing', tone: 'amber' },
       ],
       links: {
-        github: 'https://github.com/Deo-Mohan/Wipro-Project-',
+        github: 'https://github.com/alokkumarspj/Skill_Connect',
         linkedin: 'https://linkedin.com',
         email: 'mailto:mayank@skillconnect.dev',
       },
@@ -75,7 +75,7 @@ const DevelopersPage = () => {
         { label: 'MySQL / JPA', tone: 'special' },
       ],
       links: {
-        github: 'https://github.com/Deo-Mohan/Wipro-Project-',
+        github: 'https://github.com/alokkumarspj/Skill_Connect',
         linkedin: 'https://linkedin.com',
         email: 'mailto:abhinav@skillconnect.dev',
       },
@@ -85,7 +85,7 @@ const DevelopersPage = () => {
       role: 'Security, Database & QA Engineer',
       badge: 'Core Contributor',
       bio: 'Implemented stateless JWT security pipelines, database schemas and seed datasets, Docker orchestration, and automated JUnit/Postman test suites.',
-      image: '/illustrations/krishna-avatar.jpg',
+      image: '/illustrations/developer-avatar-2.jpg',
       skills: [
         { label: 'Spring Security', tone: 'special' },
         { label: 'MySQL / H2', tone: 'success' },
@@ -93,7 +93,7 @@ const DevelopersPage = () => {
         { label: 'JUnit & QA', tone: 'amber' },
       ],
       links: {
-        github: 'https://github.com/Deo-Mohan/Wipro-Project-',
+        github: 'https://github.com/alokkumarspj/Skill_Connect',
         linkedin: 'https://linkedin.com',
         email: 'mailto:ashmit@skillconnect.dev',
       },
@@ -408,7 +408,7 @@ const DevelopersPage = () => {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Button variant="solid" size="lg" iconRight={<ExternalLink className="w-4 h-4" />} asChild>
-              <a href="https://github.com/Deo-Mohan/Wipro-Project-" target="_blank" rel="noopener noreferrer" className="font-semibold">
+              <a href="https://github.com/alokkumarspj/Skill_Connect" target="_blank" rel="noopener noreferrer" className="font-semibold">
                 View on GitHub
               </a>
             </Button>

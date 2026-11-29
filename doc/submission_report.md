@@ -5,7 +5,7 @@
 **Context / Client**: Wipro Capstone Project Evaluation  
 **Document Version**: 1.0.0  
 **Submission Date**: November 2026  
-**Repository**: [https://github.com/Deo-Mohan/Wipro-Project-.git](https://github.com/Deo-Mohan/Wipro-Project-.git)  
+**Repository**: [https://github.com/alokkumarspj/Skill_Connect.git](https://github.com/alokkumarspj/Skill_Connect.git)  
 
 ---
 
@@ -58,7 +58,7 @@ In accordance with Section 14 of the Wipro specification, the project is structu
 | **5. API Documentation** | `doc/api_reference.md`<br>`tests/api-requests.http`<br>`tests/skillconnect_postman_collection.json` | Available with endpoints, schemas, and Postman v2.1 |
 | **6. Screenshots of Major Screens** | `doc/screen_showcase.md` | Available with visual layouts and screen flows |
 | **7. Test Cases / Results** | `doc/test_cases_and_results.md` | Available with JUnit 5 & Mockito test matrices |
-| **8. Git Repository Link** | `https://github.com/Deo-Mohan/Wipro-Project-.git` | Active, pushed, and publicly accessible |
+| **8. Git Repository Link** | `https://github.com/alokkumarspj/Skill_Connect.git` | Active, pushed, and publicly accessible |
 | **9. Short Project Demonstration** | `doc/project_demonstration_guide.md`<br>`run-all.ps1` / `run-all.bat` | Available with single-command startup and walkthrough |
 
 ---

@@ -56,7 +56,7 @@ const Footer = () => {
     {
       title: 'Resources',
       links: [
-        { label: 'Docs', href: 'https://github.com/Deo-Mohan/Wipro-Project-', external: true },
+        { label: 'Docs', href: 'https://github.com/alokkumarspj/Skill_Connect', external: true },
         { label: 'Privacy policy', href: '/#privacy' },
         { label: 'Terms of service', href: '/#terms' },
       ],
@@ -65,8 +65,8 @@ const Footer = () => {
       title: 'Social',
       links: [
         { label: 'x.com', href: 'https://x.com', external: true, icon: <XIcon />, iconHoverClass: 'group-hover:!text-[var(--foreground)]' },
-        { label: 'GitHub', href: 'https://github.com/Deo-Mohan/Wipro-Project-', external: true, icon: <GithubIcon />, iconHoverClass: 'group-hover:!text-[var(--foreground)]' },
-        { label: 'LinkedIn', href: 'https://linkedin.com', external: true, icon: <LinkedinIcon />, iconHoverClass: 'group-hover:!text-[#0A66C2]' },
+        { label: 'GitHub', href: 'https://github.com/alokkumarspj/Skill_Connect', external: true, icon: <GithubIcon />, iconHoverClass: 'group-hover:!text-[var(--foreground)]' },
+        { label: 'LinkedIn', href: 'https://www.linkedin.com/in/alok-thakur2004/', external: true, icon: <LinkedinIcon />, iconHoverClass: 'group-hover:!text-[#0A66C2]' },
         { label: 'YouTube', href: 'https://youtube.com', external: true, icon: <YoutubeIcon />, iconHoverClass: 'group-hover:!text-[#FF0000]' },
       ],
     },

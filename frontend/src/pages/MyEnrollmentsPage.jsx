@@ -138,20 +138,20 @@ const MyEnrollmentsPage = () => {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="px-4 py-2.5 rounded-2xl bg-secondary/80 border border-border text-center min-w-[78px]">
-              <span className="text-xl font-black block font-montserrat" style={{ color: 'var(--foreground)' }}>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <div className="px-3 py-1.5 rounded-xl bg-secondary/80 border border-border text-center min-w-[58px]">
+              <span className="text-base font-black block leading-tight font-montserrat" style={{ color: 'var(--foreground)' }}>
                 {stats.total}
               </span>
-              <span className="text-[10px] font-bold uppercase tracking-wider" style={{ color: 'var(--muted-foreground)' }}>
+              <span className="text-[9px] font-bold uppercase tracking-wider block mt-0.5" style={{ color: 'var(--muted-foreground)' }}>
                 Total
               </span>
             </div>
-            <div className="px-4 py-2.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 text-center min-w-[78px]">
-              <span className="text-xl font-black text-emerald-600 dark:text-emerald-400 block font-montserrat">
+            <div className="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-center min-w-[58px]">
+              <span className="text-base font-black text-emerald-600 dark:text-emerald-400 block leading-tight font-montserrat">
                 {stats.active}
               </span>
-              <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+              <span className="text-[9px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 block mt-0.5">
                 Active
               </span>
             </div>
