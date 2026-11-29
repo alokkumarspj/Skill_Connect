@@ -1,0 +1,42 @@
+# ==============================================================================
+# SkillConnect — Course Microservice Configuration
+# Developer: Alok Kumar
+# ==============================================================================
+server:
+  port: 8081
+
+spring:
+  application:
+    name: course-service
+  
+  # Default database is an embedded H2 in-memory DB for immediate zero-config demo
+  datasource:
+    url: jdbc:h2:mem:coursedb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password: 
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+# Enable Cross-Origin requests from React Frontend
+cors:
+  allowed-origins: "http://localhost:5173,http://localhost:3000"
+
+logging:
+  level:
+    com.skillconnect.course: INFO

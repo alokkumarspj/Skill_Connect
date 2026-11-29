@@ -1,0 +1,162 @@
+{
+  "info": {
+    "name": "SkillConnect API Collection",
+    "description": "Complete REST API tests for SkillConnect microservices (Auth, Course, Enrollment). Developer: Alok Kumar",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Auth Service (8083)",
+      "item": [
+        {
+          "name": "Login as Student (Alok Kumar)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"alok.kumar@example.com\",\n  \"password\": \"Password@123\"\n}"
+            },
+            "url": "http://localhost:8083/api/auth/login"
+          }
+        },
+        {
+          "name": "Login as Admin",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@skillconnect.com\",\n  \"password\": \"Password@123\"\n}"
+            },
+            "url": "http://localhost:8083/api/auth/login"
+          }
+        },
+        {
+          "name": "Invalid Login (401 Unauthorized)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@skillconnect.com\",\n  \"password\": \"WrongPassword\"\n}"
+            },
+            "url": "http://localhost:8083/api/auth/login"
+          }
+        },
+        {
+          "name": "Register Student",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Student Demo\",\n  \"email\": \"demo.student@example.com\",\n  \"password\": \"Password@123\",\n  \"role\": \"ROLE_STUDENT\"\n}"
+            },
+            "url": "http://localhost:8083/api/auth/register"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Course Service (8081)",
+      "item": [
+        {
+          "name": "Get All Courses",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/api/courses"
+          }
+        },
+        {
+          "name": "Search Courses (keyword & category)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/api/courses?search=Spring&category=Web%20Development"
+          }
+        },
+        {
+          "name": "Get Course by ID",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/api/courses/1"
+          }
+        },
+        {
+          "name": "Get Distinct Categories",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8081/api/courses/categories"
+          }
+        },
+        {
+          "name": "Create Course (Admin)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Cloud Native Microservices on AWS\",\n  \"category\": \"Cloud Computing\",\n  \"description\": \"Docker, Kubernetes, and ECS deployment.\",\n  \"duration\": \"10 Weeks\",\n  \"trainer\": \"Vikram Malhotra\",\n  \"fee\": 6499.00\n}"
+            },
+            "url": "http://localhost:8081/api/courses"
+          }
+        },
+        {
+          "name": "Create Course Validation Error (400 Bad Request)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"\",\n  \"category\": \"\",\n  \"fee\": -100\n}"
+            },
+            "url": "http://localhost:8081/api/courses"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Enrollment Service (8082)",
+      "item": [
+        {
+          "name": "Enroll Student in Course",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentId\": 2,\n  \"courseId\": 3\n}"
+            },
+            "url": "http://localhost:8082/api/enrollments"
+          }
+        },
+        {
+          "name": "Duplicate Enrollment Rejection (409 Conflict)",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"studentId\": 2,\n  \"courseId\": 3\n}"
+            },
+            "url": "http://localhost:8082/api/enrollments"
+          }
+        },
+        {
+          "name": "Get Student Enrollments (Student ID: 2)",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/api/enrollments/student/2"
+          }
+        },
+        {
+          "name": "Check Enrollment Status",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8082/api/enrollments/check?studentId=2&courseId=3"
+          }
+        }
+      ]
+    }
+  ]
+}

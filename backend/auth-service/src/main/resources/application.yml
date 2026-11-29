@@ -1,0 +1,44 @@
+# ==============================================================================
+# SkillConnect — Authentication & Identity Microservice Configuration
+# Developer: Alok Kumar
+# ==============================================================================
+server:
+  port: 8083
+
+spring:
+  application:
+    name: auth-service
+  
+  # Embedded H2 in-memory DB for immediate zero-config demo
+  datasource:
+    url: jdbc:h2:mem:authdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password: 
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true
+    show-sql: false
+
+# JWT Security Secret & Expiration (24 hours)
+jwt:
+  # Secret key (256-bit min for HMAC-SHA256)
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+  expiration-ms: 86400000
+
+cors:
+  allowed-origins: "http://localhost:5173,http://localhost:3000"
+
+logging:
+  level:
+    com.skillconnect.auth: INFO
